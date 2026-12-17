@@ -1,102 +1,71 @@
-<!-- Image-only GitHub profile. All visible content is rendered in SVG assets. -->
-<p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-hero-mobile.svg?v=d00eaf6a1febe9af" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/hero-next.svg?v=98189a033edc1a55" alt="lordware — embedded systems, C, C++, Python, C#, CANopen and RS-232. Lübeck, DE. Since 2017." width="960" />
-  </picture>
-</p>
-
-<p>
-  <a href="https://github.com/lordware">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-stats-mobile.svg?v=ac56c39cd15adaab" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/stats.svg?v=d767be41e74935d1" alt="GitHub statistics snapshot: stars, repositories, followers, commits and streak." width="960" />
-  </picture>
-  </a>
-</p>
+<!-- Rain on the Trave. The scheduled job refreshes activity, public records and image cache keys. -->
+<!-- Nominal dimensions from https://www.mouser.com/datasheet/2/18/1/CN_DSUB9SKT00-3327363.pdf and https://onlinedocs.microchip.com/oxy/GUID-5F9929E8-9449-480C-A67C-BBF280B5EF20-en-US-6/GUID-F0434579-F66F-47E7-81B5-D8F3030CA0C6.html -->
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-ticker-mobile.svg?v=fd13888b1eef7d5a" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/ticker.svg?v=717c10a4ab22aad1" alt="Rotating embedded firmware work queue." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-trave-mobile.svg?v=3715c759116fc364" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-trave.svg?v=87f2f8bad8519960" alt="lordware — Embedded systems and firmware in Lübeck, Germany, since 2017." width="960" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-bus-mobile.svg?v=74ca14d76561eea6" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/can-bus.svg?v=5813a492f9242c2f" alt="CANopen instrument: demo frame capture and protocol decode for node 0x1A." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-workbench-mobile.svg?v=a8e8c7f1c9b021da" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-workbench.svg?v=30727d494a0e4203" alt="DE-9 dimensions, pinout and work queue. C, C++, Python, C#, AVR, Arduino, ESP32, SPI, I²C, CANopen and RS-232." width="960" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-scope-mobile.svg?v=eb103257059a5008" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/scope.svg?v=90bbd6250ddd9540" alt="UART serial analysis: 9600 baud, 8N1, logic side of RS-232." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-canopen-mobile.svg?v=c20bb8da8f139ec9" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-canopen.svg?v=ff2ee4ab51cc7a6b" alt="CANopen demo capture, node 0x1A. Eight frames from start to heartbeat and statusword upload." width="960" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-boot-mobile.svg?v=9818c3d43bd0c94f" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/boot.svg?v=e183a88f3762ca74" alt="Embedded diagnostics: simulated POST sequence." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-uart-mobile.svg?v=2d242450ae83c752" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-uart.svg?v=24cce13a5f4b3e60" alt="UART demo. Transmit and receive decode the letters of lordware at 9600 baud, 8N1." width="960" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-hexdump-mobile.svg?v=16130b88620b7582" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/hexdump.svg?v=3ab7944b4bc5de30" alt="Memory inspector: hex and ASCII descriptor with CRC32." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-diagnostics-mobile.svg?v=e606363bd2084323" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-diagnostics.svg?v=5588dca10c367c16" alt="ATmega2560 simulation. Seven power-on checks, including a ROM checksum." width="960" />
   </picture>
 </p>
 
 <p>
-  <a href="https://github.com/lordware?tab=repositories">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-repos-mobile.svg?v=61915e3f6c98fa25" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/repos.svg?v=d3ee86ccc91e5acc" alt="Repository monitor: public source repositories." width="960" />
-  </picture>
-  </a>
-</p>
-
-<p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-lang-mobile.svg?v=124f34381a50239f" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/lang.svg?v=8012a786b14bbe49" alt="Language memory map from public repository byte counts." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-memory-mobile.svg?v=c63dfae4061b2dd5" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-memory.svg?v=fc84ec182341d8ab" alt="Memory inspector. 74-byte firmware descriptor, CRC32 48228BAE." width="960" />
   </picture>
 </p>
 
 <p>
   <a href="https://github.com/lordware?tab=overview">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-syslog-mobile.svg?v=8c78765cdeb7c254" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/syslog.svg?v=a2a28c4238932521" alt="Event log from public GitHub activity." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-activity-mobile.svg?v=a082a0cf0736aa52" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-activity.svg?v=a310ca2458a7cdf7" alt="GitHub activity, saved visitor count, public commits, contributions and current streak." width="960" />
+  </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/lordware?tab=repositories">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-records-mobile.svg?v=55630ffdd32676b6" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-records.svg?v=963e49d53677f43f" alt="Public language distribution, repository index and event log." width="960" />
   </picture>
   </a>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-activity-mobile.svg?v=3042f1a26c59a451" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/activity.svg?v=9f2236102f66bc2b" alt="Contribution activity and amber snake animation." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-contact-mobile.svg?v=c944a7f257c299bd" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-contact.svg?v=9fdef36eb60c63c1" alt="Discord · lordware1. Lübeck, Germany." width="960" />
   </picture>
 </p>
 
-<p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-visitors-mobile.svg?v=0fa5be0d548aa417" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/visitors.svg?v=87b9ab8856e4833d" alt="Profile visitor counter, cached between refreshes." width="960" />
-  </picture>
-</p>
-
-<p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-connect-mobile.svg?v=4004c4053501f7aa" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/profile-connect.svg?v=d37562f32be9e70d" alt="Discord: lordware1. Location: Lübeck, Germany." width="960" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/mark.svg?v=dc525135c7d61f98" alt="lordware instrument monogram" width="88" height="88" />
-</p>
 <img src="https://komarev.com/ghpvc/?username=lordware&amp;label=&amp;color=e6ad59&amp;style=flat-square" alt="" width="1" height="1" />

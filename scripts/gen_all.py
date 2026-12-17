@@ -5,6 +5,7 @@ import gen_profile
 import gen_instruments
 import gen_telemetry
 import gen_auxiliary
+import gen_rain
 from version_readme import update_readme
 
 
@@ -18,6 +19,7 @@ def main():
         *gen_instruments.generate(out),
         *gen_telemetry.generate(out, offline=args.offline),
         *gen_auxiliary.generate(out, offline=args.offline),
+        *gen_rain.generate(out),
     ]
     for path in panels:
         print(f'[gen_all] {path.name}')
