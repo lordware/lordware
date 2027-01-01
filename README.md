@@ -46,8 +46,8 @@
 <p>
   <a href="https://github.com/lordware?tab=overview">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-activity-mobile.svg?v=a13289c29514e97e" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-activity.svg?v=ce68f9bb778e80c0" alt="GitHub activity, saved visitor count, public commits, contributions and current streak." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-activity-mobile.svg?v=0333ad9146e43854" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-activity.svg?v=2dc4b9223a400e9f" alt="GitHub activity, saved visitor count, public commits, contributions and current streak." width="960" />
   </picture>
   </a>
 </p>
@@ -55,8 +55,8 @@
 <p>
   <a href="https://github.com/lordware?tab=repositories">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-records-mobile.svg?v=2f0a084412ac9549" />
-    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-records.svg?v=bdf2f2f329360a6e" alt="Public language distribution, repository index and event log." width="960" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-records-mobile.svg?v=f6d15a9d3ff86df0" />
+    <img src="https://raw.githubusercontent.com/lordware/lordware/main/assets/rain-records.svg?v=61c1f79783679bbe" alt="Public language distribution, repository index and event log." width="960" />
   </picture>
   </a>
 </p>
